@@ -1,0 +1,16 @@
+# зависимости
+node_modules/
+vendor/
+
+# сборки и временные файлы
+*.log
+.env
+.env.local
+.cache/
+.DS_Store
+Thumbs.db
+
+# бэкапы и дампы
+*.sql
+*.zip
+*.tar.gz
